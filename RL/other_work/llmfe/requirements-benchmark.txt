@@ -1,0 +1,30 @@
+# EKpy benchmark venv (use 3.11 or 3.12 if repo-root .venv is unsupported, e.g. free-threaded 3.14).
+#
+#   cd RL/other_work/llmfe
+#   uv venv --python 3.12 .venv312
+#   uv pip install -r requirements-benchmark.txt
+#
+# Clone upstream (required for --mock-llm-identity / --use-api), then install its stack into the same venv:
+#
+#   git clone https://github.com/nikhilsab/LLMFE.git vendor/LLMFE
+#   uv pip install -r vendor/LLMFE/requirements.txt
+#
+# PyTorch: CPU wheels are only suggested for laptops/CI without a GPU. On a GPU node, install CUDA
+# torch that matches the node (https://pytorch.org/get-started/locally/), e.g.:
+#   uv pip install torch --index-url https://download.pytorch.org/whl/cu124
+# Upstream vendor/LLMFE/requirements.txt pins older CUDA 11 stacks; if that conflicts with your
+# cluster image, install torch for your CUDA version first and trim duplicate nvidia-* lines from a
+# local copy of their requirements, or use the cluster's conda module.
+#
+# IDE / Jupyter kernel: RL/other_work/llmfe/.venv312/bin/python
+#
+# Upstream paper CSVs + metadata: benchmark_llmfe.py --data-source llmfe-repo (see script docstring).
+
+liac-arff
+xgboost
+pandas>=2.2,<3
+numpy
+scipy
+scikit-learn>=1.4,<1.6
+absl-py
+requests

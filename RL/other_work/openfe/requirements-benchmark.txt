@@ -1,0 +1,15 @@
+# Python 3.14 free-threaded (3.14t): verified on this machine with uv.
+#   cd RL/other_work/openfe
+#   uv venv --python 3.14t .venv314t
+#   uv pip install -r requirements-benchmark.txt -p .venv314t
+#
+# IDE kernel: RL/other_work/openfe/.venv314t/bin/python
+#
+# Fallback if 3.14t breaks for you: uv venv --python 3.12 .venv312
+openfe
+xgboost
+liac-arff
+matplotlib
+scikit-learn>=1.3
+pandas
+numpy

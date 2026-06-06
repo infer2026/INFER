@@ -1,0 +1,11 @@
+# Benchmark env for MAFESE (see benchmark_mafese.py docstring).
+# Prefer CPython 3.14 *without* the free-threaded build: `uv venv --python 3.14` may pick 3.14t,
+# which breaks kaleido -> orjson. Pin the interpreter explicitly, e.g.:
+#   uv python install cpython-3.14.2-linux-x86_64-gnu
+#   uv venv --python ~/.local/share/uv/python/cpython-3.14.2-linux-x86_64-gnu/bin/python3.14 .venv
+mafese>=1.0.0
+xgboost>=2.0
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.26
+liac-arff

@@ -1,0 +1,25 @@
+# Project exclude paths
+**/venv*/
+.idea
+__pycache__/
+/RL/runs/
+ML_Background/Datasets/above_90_auc/
+ML_Background/Datasets/NotFromEK2*/
+ML_Background/Datasets/openml*/
+ML_Background/Datasets/NotFromEK/
+ML_Background/Candidate_attributes/
+ML_Background/Background_classifiers_and_arffs/
+Others/
+RL/jobs_outputs/*.out
+RL/scripts/inferences/log_*
+RL/scripts/inferences/*.cache.*
+RL/scripts/kfolds/
+
+# Files to be ignored
+*.csv
+pycharm_*
+interactive_*
+job*.out
+*.sif
+
+RL/paper/
